@@ -1,4 +1,4 @@
-Welcome to the *M*any-body *A*daptive *C*onfiguration *I*nteraction *S*uite
+Welcome to the **M**any-body **A**daptive **C**onfiguration **I**nteraction **S**uite
 (MACIS) wiki!  This wiki serves as a living document track the development and
 features and of the MACIS library. Programmer and user references may be found
 in the following:
