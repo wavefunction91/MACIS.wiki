@@ -22,4 +22,4 @@ MACIS is a work in progress. Its development has been funded by the
 Computational Chemical Sciences (CCS) program of the U.S. Department of Energy
 Office of Science, Office of Basic Energy Science (BES). It was originally
 developed under the Scalable Predictive Methods for Excitations and Correlated
-Phenomena (SPEC) Center.
+Phenomena [(SPEC)](https://spec.labworks.org/home) Center.
