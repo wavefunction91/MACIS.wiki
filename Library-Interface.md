@@ -10,4 +10,4 @@ For an example usage of the `MACIS` library, see the the
 # Complete Active Space Self-Consistent Field (CASSCF)
 # Adaptive Sampling Configuration Interaction 
 # Common Utilities
-## FCIDUMP File Manupulation
+## FCIDUMP File Manipulation
